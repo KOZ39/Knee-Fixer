@@ -117,7 +117,27 @@ namespace KOZ39.KneeFixer
 
             Undo.RegisterCreatedObjectUndo(instance, $"Setup {displayName}");
 
+            var fixer = instance.GetComponent<KneeFixer>();
+            fixer.preset = FindPreset(avatar);
+            PrefabUtility.RecordPrefabInstancePropertyModifications(fixer);
+
             return instance;
+        }
+
+        private static KneeFixerPreset FindPreset(GameObject avatar)
+        {
+            if (!avatar.TryGetComponent<Animator>(out var animator) || animator.avatar == null)
+            {
+                return null;
+            }
+
+            var matches = KneeFixerUtility
+                .LoadPresets()
+                .Where(preset => preset.avatars.Contains(animator.avatar))
+                .ToArray();
+
+            // With more than one match, the user picks the preset.
+            return matches.Length == 1 ? matches[0] : null;
         }
     }
 }

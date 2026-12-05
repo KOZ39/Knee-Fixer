@@ -16,7 +16,7 @@ Click "Add to VCC" on the [VPM listing](https://koz39.github.io/vpm-listing/) to
 ## How to Use
 
 1. Right-click your avatar in the Hierarchy and select Knee Fixer > Setup.
-2. Select the preset that matches your avatar in the Inspector.
+2. The preset that matches your avatar is selected automatically. Check it in the Inspector.
 3. If no preset is available, adjust the Knee Depth value manually. You can also create a custom preset with Create > Knee Fixer > Preset in the Project window.
 4. Knee Fixer is applied automatically when the avatar is built.
 

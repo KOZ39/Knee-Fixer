@@ -13,5 +13,7 @@ MonoBehaviour:
   m_Name: Eku
   m_EditorClassIdentifier: 
   displayName: "Eku (\u30A8\u30AF)"
+  avatars:
+  - {fileID: 9000000, guid: ec8f2a85e7bd511488d4a7ab5fcd6e8a, type: 3}
   kneeDepth: 0.01
   outlineZBias: 0

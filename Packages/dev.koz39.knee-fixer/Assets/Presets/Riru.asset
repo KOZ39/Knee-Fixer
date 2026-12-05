@@ -13,5 +13,7 @@ MonoBehaviour:
   m_Name: Riru
   m_EditorClassIdentifier: 
   displayName: "Riru (\u308A\u308B)"
+  avatars:
+  - {fileID: 9000000, guid: 917dd6a1ea43af747b366823802e2692, type: 3}
   kneeDepth: 0.01
   outlineZBias: 0

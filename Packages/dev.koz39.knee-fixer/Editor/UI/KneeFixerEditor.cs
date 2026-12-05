@@ -56,14 +56,8 @@ namespace KOZ39.KneeFixer
 
         private void RefreshPresets()
         {
-            _presets = AssetDatabase
-                .FindAssets("t:KneeFixerPreset")
-                .Select(guid =>
-                    AssetDatabase.LoadAssetAtPath<KneeFixerPreset>(
-                        AssetDatabase.GUIDToAssetPath(guid)
-                    )
-                )
-                .Where(preset => preset != null)
+            _presets = KneeFixerUtility
+                .LoadPresets()
                 .OrderBy(GetDisplayName)
                 .ThenBy(preset => preset.name)
                 .Prepend((KneeFixerPreset)null)

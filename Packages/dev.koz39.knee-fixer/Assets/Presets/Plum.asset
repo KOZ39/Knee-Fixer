@@ -13,5 +13,7 @@ MonoBehaviour:
   m_Name: Plum
   m_EditorClassIdentifier: 
   displayName: "Plum (\u30D7\u30E9\u30E0)"
+  avatars:
+  - {fileID: 9000000, guid: b7eee6f2f6aff9c428b7d6af4a2e583c, type: 3}
   kneeDepth: -0.01
   outlineZBias: 0

@@ -13,5 +13,7 @@ MonoBehaviour:
   m_Name: Ichigo
   m_EditorClassIdentifier: 
   displayName: "Ichigo (\u30A4\u30C1\u30B4)"
+  avatars:
+  - {fileID: 9000000, guid: 09b4ac3a44061be40947a2330434eed2, type: 3}
   kneeDepth: 0.01
   outlineZBias: 0

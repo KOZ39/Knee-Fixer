@@ -1,4 +1,5 @@
 using System.Linq;
+using UnityEditor;
 using UnityEngine;
 using VRC.SDK3.Avatars.Components;
 
@@ -13,6 +14,17 @@ namespace KOZ39.KneeFixer
 
             return descriptors.Length > 0 ? descriptors[^1].gameObject : null;
         }
+
+        internal static KneeFixerPreset[] LoadPresets() =>
+            AssetDatabase
+                .FindAssets("t:KneeFixerPreset")
+                .Select(guid =>
+                    AssetDatabase.LoadAssetAtPath<KneeFixerPreset>(
+                        AssetDatabase.GUIDToAssetPath(guid)
+                    )
+                )
+                .Where(preset => preset != null)
+                .ToArray();
 
         internal static (KneeFixer Primary, KneeFixer[] All) FindFixers(GameObject avatarRoot)
         {

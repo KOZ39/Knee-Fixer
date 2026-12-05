@@ -13,5 +13,7 @@ MonoBehaviour:
   m_Name: Karin
   m_EditorClassIdentifier: 
   displayName: "Karin (\u30AB\u30EA\u30F3)"
+  avatars:
+  - {fileID: 9000000, guid: e90195589d5d168429fa3c35f744ed90, type: 3}
   kneeDepth: -0.01
   outlineZBias: 0.001

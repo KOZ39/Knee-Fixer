@@ -13,5 +13,7 @@ MonoBehaviour:
   m_Name: Chiffon
   m_EditorClassIdentifier: 
   displayName: "Chiffon (\u30B7\u30D5\u30A9\u30F3)"
+  avatars:
+  - {fileID: 9000000, guid: 7b90afd8132794647807a21fa26e9f71, type: 3}
   kneeDepth: -0.01
   outlineZBias: 0

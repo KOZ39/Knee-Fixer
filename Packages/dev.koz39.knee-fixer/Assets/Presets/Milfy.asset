@@ -13,5 +13,7 @@ MonoBehaviour:
   m_Name: Milfy
   m_EditorClassIdentifier: 
   displayName: "Milfy (\u30DF\u30EB\u30D5\u30A3)"
+  avatars:
+  - {fileID: 9000000, guid: 9ef94258554e06b4ab03fbe9fc914c5c, type: 3}
   kneeDepth: 0.01
   outlineZBias: 0

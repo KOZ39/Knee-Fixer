@@ -13,5 +13,6 @@ MonoBehaviour:
   m_Name: Manuka B
   m_EditorClassIdentifier: 
   displayName: "Manuka (\u30DE\u30CC\u30AB)/Style B"
+  avatars: []
   kneeDepth: 0.015
   outlineZBias: 0

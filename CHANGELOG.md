@@ -1,5 +1,11 @@
 # 변경 내역
 
+## Unreleased
+
+### Added
+
+- Setup 메뉴 사용 시 아바타 Animator의 Avatar가 있는 프리셋 자동 선택
+
 ## v2.5.3 (2026-11-04)
 
 ### Fixed
