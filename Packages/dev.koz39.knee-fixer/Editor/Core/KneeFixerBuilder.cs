@@ -206,8 +206,8 @@ namespace KOZ39.KneeFixer
 
         private static void SetupConstraints(GameObject knee, Transform lower, GameObject target)
         {
-            // The SDK normalizes one source's weight, so only GlobalWeight can halve the rotation.
-            // Keep GlobalWeight at 1; at 0.5 the knee follows only half the lower leg's rotation.
+            // Keep GlobalWeight at 1; presets assume the knee fully follows the lower leg.
+            // VRCRotationConstraint normalizes a single source's weight, so 0.5 acts the same as 1.
             SetupConstraint<VRCRotationConstraint>(knee, lower);
             SetupConstraint<VRCPositionConstraint>(lower.gameObject, target.transform);
         }
