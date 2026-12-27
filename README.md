@@ -4,6 +4,13 @@ English | [한국어](README_KO.md) | [日本語](README_JA.md)
 
 > A non-destructive knee correction tool for VRChat avatars.
 
+## Features
+
+- Reduces pinching and clipping in bent knees
+- Selects the preset that matches your avatar automatically
+- Lets you adjust Knee Depth and create custom presets
+- Scales the correction on avatars with resized legs
+
 ## Requirements
 
 - Unity 2022.3.22f1
